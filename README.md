@@ -16,9 +16,20 @@ I built a **Streamlit app** to help students find freelance gigs that fit around
 
 I used hill climbing and a genetic algorithm to explore work schedules, and multiple regression to estimate earnings.
 
-### Indian IPO Listing Gain Analysis
+### [Indian IPO Listing Gain Analysis](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis)
 
-I compared models in SAS Viya using **652 Indian IPOs** from 2010 to 2026. The ensemble model achieved a **10.6% lower mean squared error** than the decision tree, reducing it from 523.76 to 468.13.
+Analysed **652 Indian IPOs (2010–2026)** using SAS Viya
+Model Studio to investigate listing-day performance.
+
+Developed and evaluated two predictive modelling pipelines,
+with Gradient Boosting achieving **8.07% lower test ASE**
+than the Ensemble model.
+
+`SAS Viya` `Machine Learning` `Financial Analytics` `Regression`
+
+[View Project](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis) ·
+[Research Paper](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/blob/main/reports/Indian_IPO_Listing_Gain_Analysis.pdf) ·
+[Model Results](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/tree/main/model-results)
 
 ### Virtual CA Assistant · *In progress*
 
