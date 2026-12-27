@@ -1,0 +1,37 @@
+<h1 align="center">Shubhi Khandelwal</h1>
+<p align="center">
+  <strong>B.Tech in Artificial Intelligence &amp; Data Science</strong><br>
+  SVKM’s NMIMS, Indore &nbsp;·&nbsp; Class of 2028
+</p>
+
+I’m Shubhi, a third-year student at NMIMS Indore. My recent work explores two questions in finance. How accurately can we predict an IPO’s listing gain? How much can household survey data tell us about income?
+
+What I enjoy most is finding out where a model’s predictions fall short. That interest also shapes how I design charts and interfaces. I want people to understand both the estimate and its limitations.
+
+## Selected work
+
+### Indian IPO Listing Gain Analysis
+
+I compared models in SAS Viya using **652 Indian IPOs** from 2010 to 2026. The ensemble model achieved a **10.6% lower mean squared error** than the decision tree, reducing it from 523.76 to 468.13.
+
+### Virtual CA Assistant · *In progress*
+
+I’m working with **41,544 household records** to estimate total household income. I’m using cross-validation to compare decision trees, k-nearest neighbours and support vector regression across different samples of the data.
+
+### Application development and design
+
+| Project | My contribution |
+| --- | --- |
+| **Civic Complaint Management** | I contributed to an Android app that lets residents categorise complaints, view their status and locate reported issues on a map. |
+| **AI Travel Planner** | I designed a Figma prototype showing how travellers could explore personalised recommendations and plan an itinerary. |
+
+## Technical skills
+
+**Programming and databases** &nbsp; `Python` `SQL` `Java` `SQLite`  
+**Analysis and visualisation** &nbsp; `SAS Viya` `Power BI` `DAX`  
+**Development and design** &nbsp; `Android Studio` `Figma`
+
+---
+
+<p align="center"><strong>Open to internships in machine learning and data analytics</strong><br>
+I’d especially welcome the opportunity to work on financial data and help explain model results to the people who use them.</p>
