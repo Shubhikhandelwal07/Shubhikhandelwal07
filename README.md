@@ -4,11 +4,17 @@
   SVKM’s NMIMS, Indore &nbsp;·&nbsp; Class of 2028
 </p>
 
-I’m Shubhi, a third-year student at NMIMS Indore. My recent work explores two questions in finance. How accurately can we predict an IPO’s listing gain? How much can household survey data tell us about income?
+I’m Shubhi, a third-year student at NMIMS Indore. I’m interested in how people make decisions with limited time or information. My projects range from helping students fit freelance work around classes to estimating household income and predicting IPO listing gains.
 
 What I enjoy most is finding out where a model’s predictions fall short. That interest also shapes how I design charts and interfaces. I want people to understand both the estimate and its limitations.
 
 ## Selected work
+
+### Edu-Work Balance Suggestor
+
+I built a **Streamlit app** to help students find freelance gigs that fit around their classes. It matches students’ skills, experience and availability against **2,000+ local gig listings** and factors in their academic workload. Students can compare estimated earnings and plan up to **25 hours of work per week**.
+
+I used hill climbing and a genetic algorithm to explore work schedules, and multiple regression to estimate earnings.
 
 ### Indian IPO Listing Gain Analysis
 
@@ -29,7 +35,7 @@ I’m working with **41,544 household records** to estimate total household inco
 
 **Programming and databases** &nbsp; `Python` `SQL` `Java` `SQLite`  
 **Analysis and visualisation** &nbsp; `SAS Viya` `Power BI` `DAX`  
-**Development and design** &nbsp; `Android Studio` `Figma`
+**Development and design** &nbsp; `Streamlit` `Android Studio` `Figma`
 
 ---
 
