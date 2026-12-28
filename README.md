@@ -9,21 +9,28 @@
   Machine Learning &nbsp;·&nbsp; Data Analytics &nbsp;·&nbsp; Intelligent Systems
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/shubhi-khandelwal-a6811636a/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:shubhikhandelwalnmims7@gmail.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Shubhikhandelwal07?tab=repositories">Repositories</a>
+</p>
+
 ---
 
 ## About me
 
-I’m a third-year undergraduate at NMIMS Indore, interested in how
-data and algorithms can help people make decisions under uncertainty.
+I’m a third-year AI and Data Science undergraduate at NMIMS Indore,
+with a particular interest in financial analytics, applied machine
+learning and optimisation.
 
-Two questions have shaped much of my recent work. How reliably
-can we predict financial outcomes? And how can we make those
-predictions useful to someone making a decision?
+I enjoy working through the entire process of a project, from
+exploring a dataset and comparing algorithms to designing an
+interface that makes the results easier to understand.
 
-My projects explore these questions through financial modelling,
-optimisation and interactive applications. I particularly enjoy
-comparing different approaches, understanding where they fall short
-and designing visualisations that make the results easier to interpret.
+My recent work explores IPO listing gains, student freelance planning
+and household income estimation.
 
 ## Selected work
 
@@ -31,26 +38,23 @@ and designing visualisations that make the results easier to interpret.
 
 *Artificial Intelligence · Optimisation · Interactive Web Application*
 
-How much freelance work can a student reasonably take on without
-compromising their study schedule?
+How much freelance work can a student realistically fit around
+an academic schedule?
 
-I built EduWork Balance around this question. The application helps
-students plan their working hours, explore earning opportunities
-and assess whether their income goals are achievable within their
-available time.
+I built EduWork Balance to explore this question through an
+interactive planner that considers study commitments, available
+working hours, skills and income goals.
 
 - Compared Hill Climbing and Genetic Algorithms against an exact solution.
 - Used aggregated statistics from 2,000 sample gig records alongside illustrative rates.
-- Developed seven interactive views covering earnings, workload,
+- Developed seven interactive views covering income, workload,
   savings, skill rankings and algorithm comparisons.
-- Incorporated study commitments, skill availability and weekly
-  working-hour constraints into the planner.
 
 `Python` `Streamlit` `Plotly` `Pandas` `NumPy`
 
-[Live Application](https://eduwork-balance.streamlit.app/) &nbsp;·&nbsp;
+[Live Demo](https://eduwork-balance.streamlit.app/) &nbsp;·&nbsp;
 [Source Code](https://github.com/Shubhikhandelwal07/eduwork-balance) &nbsp;·&nbsp;
-[Planner Algorithms](https://github.com/Shubhikhandelwal07/eduwork-balance/blob/main/planner.py)
+[Algorithms](https://github.com/Shubhikhandelwal07/eduwork-balance/blob/main/planner.py)
 
 ---
 
@@ -58,13 +62,12 @@ available time.
 
 *Predictive Modelling · Financial Analytics · Academic Research*
 
-I investigated whether investor demand, market expectations and
-issue characteristics could help explain listing-day gains in
-the Indian IPO market.
+I analysed **652 Indian IPOs between 2010 and 2026** to investigate
+the relationship between investor demand, issue characteristics
+and listing-day performance.
 
-Working with **652 Indian IPO records from 2010 to 2026**, I
-developed and evaluated two modelling pipelines in SAS Viya
-Model Studio.
+Using SAS Viya Model Studio, I developed and evaluated two
+predictive modelling pipelines.
 
 | Evaluation | Custom Pipeline | Prebuilt Pipeline |
 |---|---|---|
@@ -73,15 +76,37 @@ Model Studio.
 | R² | 0.42 | 0.37 |
 
 Gradient Boosting achieved **8.07% lower test ASE** than the
-Ensemble model. The results also highlighted how much variation
-in listing gains remained unexplained by the models.
+Ensemble model, although a substantial portion of the variation
+in listing gains remained unexplained.
 
 `SAS Viya` `Regression` `Machine Learning` `Statistical Analysis`
 
 [Repository](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis) &nbsp;·&nbsp;
 [Research Paper](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/blob/main/reports/Indian_IPO_Listing_Gain_Analysis.pdf) &nbsp;·&nbsp;
-[Model Evaluation](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/tree/main/model-results) &nbsp;·&nbsp;
+[Model Results](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/tree/main/model-results) &nbsp;·&nbsp;
 [Dataset](https://github.com/Shubhikhandelwal07/indian-ipo-listing-gain-analysis/tree/main/dataset)
+
+---
+
+### [CivicConnect](https://github.com/Shubhikhandelwal07/civicconnect-android)
+
+*Android Development · Civic Technology · UI/UX Design*
+
+An Android application that brings civic issue reporting,
+complaint tracking and administrative insights together through
+dedicated citizen and official interfaces.
+
+- Category-based complaint registration with photographic evidence.
+- Complaint tracking through unique identification numbers.
+- Visual dashboards displaying resolution rates, complaint
+  distribution and severity levels.
+- Location-based analysis and local data storage using SQLite.
+
+`Java` `XML` `SQLite` `Android Studio` `UI/UX`
+
+[Source Code](https://github.com/Shubhikhandelwal07/civicconnect-android) &nbsp;·&nbsp;
+[Application Preview](https://github.com/Shubhikhandelwal07/civicconnect-android/tree/main/docs/screenshots) &nbsp;·&nbsp;
+[Interface Layouts](https://github.com/Shubhikhandelwal07/civicconnect-android/tree/main/app/src/main/res/layout)
 
 ---
 
@@ -89,56 +114,51 @@ in listing gains remained unexplained by the models.
 
 *Machine Learning · Household Finance · Income Estimation*
 
-I’m exploring how household characteristics and expenditure
-patterns can be used to estimate total household income.
+I’m exploring whether household characteristics and expenditure
+patterns can help estimate total household income.
 
-The project involves **41,544 household records and 60 variables**.
-I’m currently comparing Decision Tree Regression, K-Nearest
-Neighbours and Support Vector Regression using K-Fold
-Cross-Validation.
+Working with **41,544 household records and 60 variables**, I’m
+comparing Decision Tree Regression, K-Nearest Neighbours and
+Support Vector Regression using K-Fold Cross-Validation.
 
-My focus is on understanding how consistently each model performs
-across different samples of household data.
+My current focus is understanding how consistently these models
+perform across different samples of household data.
 
 `Python` `Regression` `Cross-Validation` `Data Analysis`
 
-## Other projects
+## Design experience
 
-| Project | Contribution |
-|---|---|
-| **Civic Complaint Management** | Contributed to an Android application for reporting civic issues, tracking complaint status and locating reported problems on a map. |
-| **AI-Based Travel Planner** | Designed a Figma prototype for personalised travel recommendations and itinerary planning. |
+**AI-Based Travel Planner** — Designed a Figma prototype exploring
+personalised travel recommendations, destination discovery and
+itinerary planning.
 
 ## Technical skills
 
-| Area | Technologies |
+| Area | Technologies & Concepts |
 |---|---|
 | Programming | Python, Java, SQL |
 | Machine Learning | Regression, Decision Trees, KNN, SVM, Ensemble Learning |
-| Artificial Intelligence | Hill Climbing, Genetic Algorithms, Constraint-Based Optimisation |
+| Artificial Intelligence | Hill Climbing, Genetic Algorithms, Optimisation |
 | Data Analysis | Pandas, NumPy, SAS Viya |
 | Data Visualisation | Power BI, DAX, Plotly |
-| Application Development | Streamlit, Android Studio, SQLite |
+| Application Development | Streamlit, Android Studio, SQLite, XML |
 | Tools & Design | Git, GitHub, VS Code, Figma |
 
 ## Currently exploring
 
 - Explainable machine learning and model interpretation
-- Generative AI and its practical applications
+- Generative AI and large language models
 - Financial analytics and decision-support systems
 
 ---
 
 <p align="center">
-  <strong>Open to Internship Opportunities</strong>
-</p>
-
-<p align="center">
+  <strong>Open to Internship Opportunities</strong><br><br>
   Machine Learning &nbsp;·&nbsp; Artificial Intelligence &nbsp;·&nbsp; Data Analytics
 </p>
 
 <p align="center">
-  I’m particularly interested in opportunities where I can work
-  with real datasets, evaluate models and build applications
-  that people can use.
+  <a href="https://www.linkedin.com/in/shubhi-khandelwal-a6811636a/">Connect on LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:shubhikhandelwalnmims7@gmail.com">Get in touch</a>
 </p>
